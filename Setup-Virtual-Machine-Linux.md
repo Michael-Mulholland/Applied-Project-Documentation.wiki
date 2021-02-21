@@ -1,6 +1,6 @@
 ## Requirements
 
-[VirtualBox 6.1.16 (Windows Hosts)](https://www.virtualbox.org/wiki/Downloads)
+[VirtualBox 6.1.16 (Windows Hosts)](https://www.virtualbox.org/wiki/Downloads)<br>
 [Ubuntu 20.04.1 LTS](https://ubuntu.com/download/desktop)
 
 ## Setup
