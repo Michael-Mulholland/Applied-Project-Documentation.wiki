@@ -18,3 +18,9 @@ and medical fields.<br>
 - Mobile application.
 - Secure database.
 - An algorithm to compare captured movement
+
+<br>
+
+<p align="center">
+  <img src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/26.PNG" width="900" height="600">
+</p>
