@@ -1,29 +1,18 @@
-Our goal is to create an application that can detect concussion on an individual by tracking their eye
-movement and using the data captured to compare against base line images of a concussed and non-concussed person.
-By using a mobile device camera, we want to track the movement of the individual’s pupil by having the patient follow a dot on screen that draws a pattern. After capturing and mapping this movement we will then have our software compare the mapped image against base line images for both concussed and non concussed patients, and have the software advise the operator of its diagnosis.<br>
+<a href="https://www.gmit.ie/" >
+<p align="center"><img src="https://i.ibb.co/f1ZQSkt/logo-gmit.png"
+alt="GMIT Logo" width="500" height="200"/>
+</p></a>
 
-With each capture we will be adding relevant information to a secure database that is creating a data
-set which could be used in further research into concussion/brain trauma in both the technological
-and medical fields.<br>
+***
 
-## Research
-- Medical concussions.
-- Real time object tracking.
-- Data analysis.
-- Machine learning.
-- GDPR – relating to personal information storage.
-- Average consumer mobile phone specs.
-
-## Technology
-- Mobile application.
-- Secure database.
-- An algorithm to compare captured movement
-
-<br>
-
-<p align="center">
-  <img src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/26.PNG" width="900" height="600">
-</p>
+| **Project Title** | Concussion Detection Application
+| :------------- |:-------------|
+| **Course**              | BSc (Hons) in Software Development |
+| **Module**              | Applied Project and Minor Dissertation |
+| **Institute**           | [Galway-Mayo Institute of Technology](https://www.gmit.ie/) |
+| **Students**             | [Anthony Moore](https://github.com/AntoMoore) - G00170900@gmit.ie <br> [Darragh Lally](https://github.com/DarraghLally) - G00220290@gmit.ie <br> [Michael Mulholland](https://github.com/Michael-Mulholland) - G00362383@gmit.ie  |
+| **Project Supervisor**     | Damien Costello |
+| **Module Supervisor**   | Dr. John Healy |
 
 ***
 * [Home](https://github.com/G00362383/G00362383/wiki/Home)
