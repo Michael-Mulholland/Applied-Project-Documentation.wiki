@@ -16,6 +16,6 @@ alt="GMIT Logo" width="500" height="200"/>
 
 ***
 * [Home](https://github.com/G00362383/G00362383/wiki/Home)
-* [MongoDB Setup](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/MongoDB-Setup)
 * [Getting openCV and dLibs working](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/Getting-openCV-and-dLibs-working)
+* [MongoDB Setup](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/MongoDB-Setup)
 * [User Guide](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/User-Guide)
