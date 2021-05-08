@@ -114,7 +114,11 @@ And then click the Submit button.
   <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/ReadInjuryTest.PNG">
 </p>
 
-The eye data that is then read from the server and is presented to the user in a series of graphs using matplotlib. The first graph is the default plotted eye data fig 6.14.
+***
+
+Once the Read Baseline test or the Injury Test is run, the eye data that is then read from the server and is presented to the user in a series of graphs using matplotlib. 
+
+The first graph is the default plotted eye data..
 
 <p align="center">
   <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/fig8.PNG">
@@ -126,7 +130,7 @@ The second is a combination of kmeans clustering with scatter and plot.
   <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/fig9.PNG">
 </p>
 
-The default image generated from the eye data is then processed by keras using the pre-trained model. The results of the image classification are then displayed in the terminal fig 6.16.
+The default image generated from the eye data is then processed by keras using the pre-trained model. The results of the image classification are then displayed in the terminal.
 
 <p align="center">
   <img width="1100" height="50" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/fig10.PNG">
