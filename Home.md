@@ -16,8 +16,6 @@ alt="GMIT Logo" width="500" height="200"/>
 
 ***
 * [Home](https://github.com/G00362383/G00362383/wiki/Home)
-* [MongoDB](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/MongoDB)
-* [Setup Virtual Machine Linux](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/Setup-Virtual-Machine-Linux)
-* [Setup VM](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/Setup-VM)
-* [Webcam Linux Virtual Machine](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/Webcam-Linux-Virtual-Machine)
-* [References](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/References)
+* [MongoDB Setup](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/MongoDB-Setup)
+* [Getting openCV and dLibs working](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/Getting-openCV-and-dLibs-working)
+* [User Guide](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/User-Guide)
