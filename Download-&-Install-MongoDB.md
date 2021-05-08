@@ -2,7 +2,7 @@
 
 Follow the steps to install MongoDB on Windows 10
 
-<b>Step 1.</b> Go to link and Download MongoDB Community Server.  We willinstall the 64-bit version for Windows.
+<b>Step 1.</b> Click the following [link](https://www.mongodb.com/try/download/community) and Download MongoDB Community Server.  We will install the 64-bit version for Windows.
 
 <p align="center">
   <img src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/1.PNG" >
@@ -57,6 +57,35 @@ Follow the steps to install MongoDB on Windows 10
 ***
 <br>
 
+## Create a MongoDB Account
+
+- Click the following [link](https://www.mongodb.com/try) and fill in your details.  Once finished, click on Sign up.
+
+<p align="center">
+  <img src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/9.PNG" >
+</p>
+
+***
+<br>
+
+## Create A Cluster
+
+- Click on the Create a New Cluster button.
+
+<p align="center">
+  <img src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/10.PNG" >
+</p>
+
+<br>
+
+- Click on aws, select your region and click Create Cluster.
+
+<p align="center">
+  <img src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/11.png" >
+</p>
+
+***
+<br>
 
 
 ## Create New Database
@@ -163,9 +192,3 @@ To allow access from our project.
 * [Webcam Linux Virtual Machine](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/Webcam-Linux-Virtual-Machine)
 * [References](https://github.com/Michael-Mulholland/Applied-Project-Documentation/wiki/References)
 ***
-
-## References
-
-<b>[1]</b> Smita Agrawal et al. “Survey on Mongodb: an open-source document database”.In:Database1.2 (2015), p. 4.<br>
-<b>[2]</b> Divya Chauhan and KL Bansal. “Using the Advantages of NoSQL: A case study on MongoDB”. In: International Journal on Recent and Innovation Trends in Computing and Communication5.2 (2017), pp. 90–93.<br>
-<b>[3]</b> Kristina Chodorow. MongoDB:  the  definitive  guide:  powerful  and  scalable data storage. ” O’Reilly Media, Inc.”, 2013.<br>
