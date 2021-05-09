@@ -21,7 +21,6 @@ The user will have a number of options for both creating and processing eye test
 ***
 
 ## Baseline Test
-The first capture is the base-line test. This is taken when the individual is in a non-injured state.
 
 Enter in the following data:
 ```
@@ -34,23 +33,23 @@ And then click the Submit button.
   <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/Baseline.PNG">
 </p>
 
-The threshold slider can then be adjusted to suit the lighting conditions and detect the eyes. The head should be placed in the center of the screen, with the red dot in the cross section between the two eyes. 
+Adjusted the threshold slider to suit the lighting conditions and detect the eyes.
 
 <p align="center">
   <img width="460" height="200" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/Slider.PNG">
 </p>
 
-When the user is ready they can press ”R” to begin the eye test. After the eye test has concluded the data will be stored in the baseline database and the user will be returned to the main menu.
+Press ”R” to begin the eye test and follow the red dot around the screen.
 
 <p align="center">
   <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/Capture.PNG">
 </p>
 
+Press ESC to exit the test.
+
 ***
 
 ## Injury Test
-
-The injury test will occur after the individual has had a suspected concussive injury.
 
 Enter in the following data:
 ```
@@ -65,75 +64,16 @@ And then click the Submit button.
   <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/InjuryTest.PNG">
 </p>
 
-The threshold slider can then be adjusted to suit the lighting conditions and detect the eyes. The head should be placed in the center of the screen, with the red dot in the cross section between the two eyes. 
+Adjusted the threshold slider to suit the lighting conditions and detect the eyes.
 
 <p align="center">
   <img width="460" height="200" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/Slider.PNG">
 </p>
 
-When the user is ready they can press ”R” to begin the eye test. After the eye test has concluded the data will be stored in the baseline database and the user will be returned to the main menu.
+Press ”R” to begin the eye test and follow the red dot around the screen.
 
 <p align="center">
   <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/Capture.PNG">
-</p>
-
-***
-
-
-
-
-
-
-
-
-
-
-## Read Baseline
-
-Enter in the following data:
-```
-Enter File Name
-```
-And then click the Submit button.
-
-<p align="center">
-  <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/ReadBaseline.PNG">
-</p>
-
-***
-
-## Read Injury Test
-
-Enter in the following data:
-```
-Enter File Name
-```
-And then click the Submit button.
-
-<p align="center">
-  <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/ReadInjuryTest.PNG">
-</p>
-
-***
-
-Once the Read Baseline test or the Injury Test is run, the eye data that is then read from the server and is presented to the user in a series of graphs using matplotlib. 
-
-The first graph is the default plotted eye data..
-
-<p align="center">
-  <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/fig8.PNG">
-</p>
-
-The second is a combination of kmeans clustering with scatter and plot.
-
-<p align="center">
-  <img width="460" height="400" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/fig9.PNG">
-</p>
-
-The default image generated from the eye data is then processed by keras using the pre-trained model. The results of the image classification are then displayed in the terminal.
-
-<p align="center">
-  <img width="1100" height="50" src="https://github.com/Michael-Mulholland/Applied-Project-Documentation/blob/main/Images/fig10.PNG">
 </p>
 
 ***
